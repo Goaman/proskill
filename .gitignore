@@ -54,3 +54,9 @@ $RECYCLE.BIN/
 .directory
 .Trash-*
 .nfs*
+
+# Bun / Node
+node_modules/
+bun.lockb
+.DS_Store
+
